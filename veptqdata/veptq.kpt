@@ -1,0 +1,235 @@
+<panotour version="2.5.1.400">
+ <project startMouseType="moveto" workspaceHeight="679" VRCursorAlpha="255" autorotationDelay="1" objectId="0" startSoundsON="true" workspaceOriginX="-1" autorotationSpeed="5" VRdesktop="right" startWithLittlePlanet="false" workspaceOriginY="-1" startVolume="100" startZoomOnCursor="false" autotourMode="autotourModeFull" startChangeCursor="true" VRcursordisplay="always" startTouchType="drag2d" autorotationDirection="right" workspaceScale="-1" VRIconsAlpha="255" relativePath="True" startControlsHidden="false" hideControlsDuringIntroduction="true" VRCursorColor="#ffffff" VRIconsColor="#ffffff" workspaceWidth="946">
+  <description backgroundAlpha="255" foregroundAlpha="255" backgroundColor="#ffffff" name="New Project" foregroundColor="#000000"/>
+  <group thumbMode="False" nbColumn="-1" objectId="38" explicit="False" x="1" y="57">
+   <description backgroundAlpha="255" foregroundAlpha="255" backgroundColor="#808080" name="Group 38" foregroundColor="#ffffff"/>
+   <pano phi="0" type="0" minFov="1" heading="-7.400000000000006" maxFov="90" startFov="55.9809" y="-1" objectId="37" planar="false" startYaw="163.083" hFov="360" maxPixelZoom="true" vFov="120" lowres="true" startPitch="2.73155" x="-1" dontGenerateTiles="false" tourDirectory="fdyjhrfvf_37">
+    <description backgroundAlpha="255" filename="../../../Downloads/fdyjhrfvf.png" foregroundAlpha="255" backgroundColor="#ffffff" name="fdyjhrfvf" foregroundColor="#000000"/>
+   </pano>
+  </group>
+  <build useMultiResolution="true" iBookTour="false" useMobileScale="true" baseDir="C:/Users/Учитель/Desktop/фото склейка/tur2" filename="veptq" desktopTour="true" html5Tour="true" flashTour="true" displayErrors="true" htmlTemplate="fullpage.html" encryptConfig="false" lang="en" exportComments="true" imgJpegQuality="9" mobilesTour="true" websiteWithCredentials="false"/>
+  <plugins/>
+  <author url="" objectId="1">
+   <description/>
+  </author>
+  <tooltipstyle roundedge="0" fontfamily="Arial" fontstyle="bold" shadowed="true" borderwidth="0" displayBackground="false" fontsize="14">
+   <foregroundColor color="#ffffff" alpha="1" source="customColor"/>
+   <backgroundColor color="#aeaeae" alpha="1" source="customColor"/>
+   <borderColor color="#ffffff" alpha="1" source="customColor"/>
+   <shadowColor color="#000000" alpha="1" source="customColor"/>
+  </tooltipstyle>
+  <presetActions>
+   <presetAction id="user_defaultpoint0" locked="False" timestamp="0" isDefault="True" objectId="0" type="actionicon" spotType="point">
+    <description previewFile="../../../../../Program Files/Kolor/Panotour Pro 2.5/Resources/spots/classic/hotspot_neutral.png" name="Default Point Spot Style" description="tr:This is the default preset for point spots"/>
+    <display type="point">
+     <bool id="fileorlib" customize="false" name="Use icon from library" default="true" uiPreview="false"/>
+     <filechooser id="icon" filters="images,flash" conditionalParam="fileorlib" customize="false" allowRemote="true" name="Icon file" conditionalValues="false" allowEmpty="false" default="" uiPreview="false"/>
+     <spoticonchooser id="iconChooser" conditionalParam="fileorlib" customize="false" name="Icon" conditionalValues="true" default="theme02|tr:Neutral|image" uiPreview="false" allowSequences="true"/>
+     <row id="rowcolor" conditionalParam="fileorlib" customize="false" conditionalValues="true" uiPreview="false">
+      <bool id="customcolor" customize="false" name="Custom color" default="false" uiPreview="false"/>
+      <color id="iconcolor" needAlpha="true" conditionalParam="customcolor" customize="false" allowDynamicSource="false" name="Color" conditionalValues="true" default="#fdc400" source="customColor" uiPreview="false" defaultAlpha="1"/>
+     </row>
+     <size id="size" customize="false" name="Size" uiPreview="false" needKeepRatio="false">
+      <dimension id="width" minimum="0" needAutomatic="false" customize="false" availableUnits="pixel" maximum="999" currentUnit="pixel" name="Width" default="0" uiPreview="false"/>
+      <dimension id="height" minimum="0" needAutomatic="false" customize="false" availableUnits="pixel" maximum="999" currentUnit="pixel" name="Height" default="0" uiPreview="false"/>
+     </size>
+     <advanced id="advancedGrp" customize="false" uiPreview="false">
+      <bool id="zoom" customize="false" name="Change size according to zoom level" default="false" uiPreview="false"/>
+      <bool id="alphaonhover" customize="false" name="Change transparency on over" default="false" uiPreview="false"/>
+      <bool id="scaleonhover" customize="false" name="Scale on over" default="false" uiPreview="false"/>
+      <number id="rotationAngle" minimum="0" customize="false" maximum="360" name="Rotation angle" default="0" uiPreview="false" suffix=" °"/>
+      <select id="anchor" customize="false" name="Anchor position" default="center" uiPreview="false">
+       <item name="Center" value="center"/>
+       <item name="Bottom" value="bottom"/>
+      </select>
+     </advanced>
+    </display>
+    <display flags="haspermanenttooltip" type="common">
+     <bool id="pauserotationonhover" customize="false" name="Pause autorotation on hover" default="false" uiPreview="false"/>
+     <string id="tooltipTemplate" customize="false" name="Tooltip text or placeholder" description="Enter a tooltip text which will be assigned to all spots with that style.&#xa;And/or use a placeholder&#xa;- %p for the target panorama or group name&#xa;- %d for the target panorama or group description" needTranslation="true" default="" uiPreview="false"/>
+     <select id="permanentTooltipDesktop" customize="false" name="Tooltip rule for desktop" default="tooltipdesktoponhover" uiPreview="false">
+      <item name="On hover" value="tooltipdesktoponhover"/>
+      <item name="Permanent" value="tooltipdesktoppermanent"/>
+     </select>
+     <select id="permanentTooltipDevices" customize="false" name="Tooltip rule for tablet/mobile devices" default="tooltipdevicesnever" uiPreview="false">
+      <item name="Never" value="tooltipdevicesnever"/>
+      <item name="Permanent" value="tooltipdevicespermanent"/>
+     </select>
+    </display>
+    <action id="object" locked="False" sourceId="-1" startYaw="0" depends="" callTemplate="loadpanoramaactioncall.tmpl" customTargetView="False" name="Go to a panorama or a group" description="Load a specific panorama or the first panorama of a specific group." contentTemplate="" type="Object" category="basic" startPitch="0" targetId="-1" internal="0" startFov="0">
+     <select id="sourcetransition" customize="true" name="Source transition" default="none" uiPreview="false">
+      <item name="None" value="none"/>
+      <item name="Look to the spot" value="looktospot"/>
+      <item name="Zoom in on the spot" value="zoominonspot"/>
+      <item name="Zoom out" value="zoomoutonpanorama"/>
+     </select>
+     <select id="targettransition" customize="true" name="Target transition" default="loadspotview" uiPreview="false">
+      <item name="None" value="none"/>
+      <item name="Custom view to panorama view" value="spotviewtopanoview"/>
+      <item name="Load custom view" value="loadspotview"/>
+      <item name="Load panorama view" value="loadpanoview"/>
+      <item name="Panorama view to custom view" value="panoviewtospotview"/>
+     </select>
+    </action>
+   </presetAction>
+   <presetAction id="user_defaultlensflare0" locked="False" timestamp="0" isDefault="True" objectId="0" type="actionlensflare" spotType="lensflare">
+    <description previewFile=":/UI/spotlensflarepreview.png" name="Default Lensflare Style" description="tr:This is the default preset for lensflares"/>
+   </presetAction>
+   <presetAction id="user_defaultmap0" locked="False" timestamp="0" isDefault="True" objectId="0" type="actioniconmap" spotType="pointmap">
+    <description previewFile="../../../../../Program Files/Kolor/Panotour Pro 2.5/Resources/spots/classic/hotspot_neutral.png" name="Default Map Spot Style" description="tr:This is the default preset"/>
+    <display type="pointmap">
+     <bool id="fileorlib" customize="false" name="Use icon from library" default="true" uiPreview="false"/>
+     <filechooser id="icon" filters="images,flash" conditionalParam="fileorlib" customize="false" allowRemote="true" name="Icon file" conditionalValues="false" allowEmpty="false" default="" uiPreview="false"/>
+     <spoticonchooser id="iconChooser" conditionalParam="fileorlib" customize="false" name="Icon" conditionalValues="true" default="theme02|tr:Neutral|image" uiPreview="false" allowSequences="false"/>
+     <row id="rowcolor" conditionalParam="fileorlib" customize="false" conditionalValues="true" uiPreview="false">
+      <bool id="customcolor" customize="false" name="Custom color" default="false" uiPreview="false"/>
+      <color id="iconcolor" needAlpha="true" conditionalParam="customcolor" customize="false" allowDynamicSource="false" name="Color" conditionalValues="true" default="#fdc400" source="customColor" uiPreview="false" defaultAlpha="1"/>
+     </row>
+     <size id="size" customize="false" name="Size" uiPreview="false" needKeepRatio="false">
+      <dimension id="width" minimum="0" needAutomatic="false" customize="false" availableUnits="pixel" maximum="999" currentUnit="pixel" name="Width" default="0" uiPreview="false"/>
+      <dimension id="height" minimum="0" needAutomatic="false" customize="false" availableUnits="pixel" maximum="999" currentUnit="pixel" name="Height" default="0" uiPreview="false"/>
+     </size>
+     <advanced id="advancedGrp" customize="false" uiPreview="false">
+      <select id="anchor" customize="false" name="Anchor position" default="center" uiPreview="false">
+       <item name="Center" value="center"/>
+       <item name="Bottom" value="bottom"/>
+      </select>
+     </advanced>
+    </display>
+    <display flags="nostoponhover" type="common">
+     <string id="tooltipTemplate" customize="false" name="Tooltip text or placeholder" description="Enter a tooltip text which will be assigned to all spots with that style.&#xa;And/or use a placeholder&#xa;- %p for the target panorama or group name&#xa;- %d for the target panorama or group description" needTranslation="true" default="" uiPreview="false"/>
+    </display>
+    <action id="object" locked="False" sourceId="-1" startYaw="0" depends="" callTemplate="loadpanoramaactioncall.tmpl" customTargetView="False" name="Go to a panorama or a group" description="Load a specific panorama or the first panorama of a specific group." contentTemplate="" type="Object" category="basic" startPitch="0" targetId="-1" internal="0" startFov="0">
+     <select id="sourcetransition" customize="true" name="Source transition" default="none" uiPreview="false">
+      <item name="None" value="none"/>
+      <item name="Zoom out" value="zoomoutonpanorama"/>
+     </select>
+     <select id="targettransition" customize="true" name="Target transition" default="loadspotview" uiPreview="false">
+      <item name="None" value="none"/>
+      <item name="Custom view to panorama view" value="spotviewtopanoview"/>
+      <item name="Load custom view" value="loadspotview"/>
+      <item name="Load panorama view" value="loadpanoview"/>
+      <item name="Panorama view to custom view" value="panoviewtospotview"/>
+     </select>
+    </action>
+   </presetAction>
+   <presetAction id="user_defaultimage0" locked="False" timestamp="0" isDefault="True" objectId="0" type="actionrectpicture" spotType="rectpicture">
+    <description previewFile=":/UI/spotpicturepreview.png" name="Default Picture Spot Style" description="tr:This is the default preset for picture hotspots"/>
+    <display type="rectpicture">
+     <select id="picturedisplay" customize="false" name="Picture display" default="always" uiPreview="false">
+      <item name="Always" value="always"/>
+      <item name="On hover" value="onhover"/>
+      <item name="On click" value="onclick"/>
+      <item name="Hidden" value="hidden"/>
+     </select>
+     <number id="changepicturedelay" minimum="0" conditionalParam="picturedisplay" customize="false" maximum="2000" name="Fade in/out duration" conditionalValues="onhover,onclick" default="0" uiPreview="false" suffix=" ms"/>
+     <group id="flyonclickGrp" conditionalParam="picturedisplay" customize="false" name="Maximize picture options" conditionalValues="always,onhover,hidden" uiPreview="false">
+      <bool id="flyonclick" customize="false" name="Maximize picture on click" default="false" uiPreview="false"/>
+      <dimension id="flyingwidth" minimum="0" needAutomatic="false" conditionalParam="flyonclick" customize="false" availableUnits="pixel" maximum="9999" currentUnit="pixel" name="Maximized width" conditionalValues="true" default="0" uiPreview="false"/>
+      <dimension id="flyingheight" minimum="0" needAutomatic="false" conditionalParam="flyonclick" customize="false" availableUnits="pixel" maximum="9999" currentUnit="pixel" name="Maximized height" conditionalValues="true" default="0" uiPreview="false"/>
+     </group>
+     <advanced id="advancedGrp" customize="false" uiPreview="false">
+      <bool id="parallax" customize="false" name="Parallax effect" default="false" uiPreview="false"/>
+      <select id="parallaxstrength" conditionalParam="parallax" customize="false" name="Parallax strength" conditionalValues="true" default="0.5" uiPreview="false">
+       <item name="Small" value="0.25"/>
+       <item name="Medium" value="0.5"/>
+       <item name="Large" value="0.75"/>
+       <item name="Maximum" value="1.00"/>
+      </select>
+      <select id="parallaxmode" conditionalParam="parallax" customize="false" name="Parallax mode" conditionalValues="true" default="rotation" uiPreview="false">
+       <item name="Move in same direction as the sphere" value="rotation"/>
+       <item name="Move in opposite direction of the sphere" value="displacement"/>
+      </select>
+     </advanced>
+    </display>
+    <display type="common">
+     <bool id="pauserotationonhover" customize="false" name="Pause autorotation on hover" default="false" uiPreview="false"/>
+     <string id="tooltipTemplate" customize="false" name="Tooltip text or placeholder" description="Enter a tooltip text which will be assigned to all spots with that style.&#xa;And/or use a placeholder&#xa;- %p for the target panorama or group name&#xa;- %d for the target panorama or group description" needTranslation="true" default="" uiPreview="false"/>
+    </display>
+    <action id="none" locked="False" depends="" callTemplate="" name="" description="" contentTemplate="" type="" category="" internal="0"/>
+   </presetAction>
+   <presetAction id="user_defaultpolygon0" locked="False" timestamp="0" isDefault="True" objectId="0" type="actionpolygon" spotType="polygon">
+    <description previewFile=":/UI/spotpolygonpreview.png" name="Default Polygon Spot Style" description="tr:This is the default preset for polygon hotspots"/>
+    <display type="polygon">
+     <select id="displayedwhen" customize="false" name="Polygon display" default="always" uiPreview="false">
+      <item name="Always" value="always"/>
+      <item name="On hover" value="onhover"/>
+      <item name="Never" value="never"/>
+     </select>
+     <color id="bordercolor" needAlpha="true" customize="false" allowDynamicSource="false" name="Border color" default="#ffffff" source="customColor" uiPreview="false" defaultAlpha="1"/>
+     <dimension id="borderwidth" minimum="0" needAutomatic="false" customize="false" availableUnits="pixel" maximum="9999" currentUnit="pixel" name="Border width" default="1" uiPreview="false"/>
+     <color id="fillcolor" needAlpha="true" customize="false" allowDynamicSource="false" name="Fill color" default="#ffffff" source="customColor" uiPreview="false" defaultAlpha="0.4"/>
+     <group id="displayedWhenAlwaysGrp" conditionalParam="displayedwhen" customize="false" name="Display options on hover state" conditionalValues="always" uiPreview="false">
+      <bool id="alwayshoverstate" customize="false" name="Change display on hover" default="false" uiPreview="false"/>
+      <color id="bordercolorhover" needAlpha="true" conditionalParam="alwayshoverstate" customize="false" allowDynamicSource="false" name="Border color on hover" conditionalValues="true" default="#ffffff" source="customColor" uiPreview="false" defaultAlpha="1"/>
+      <dimension id="borderwidthhover" minimum="0" needAutomatic="false" conditionalParam="alwayshoverstate" customize="false" availableUnits="pixel" maximum="9999" currentUnit="pixel" name="Border width on hover" conditionalValues="true" default="4" uiPreview="false"/>
+      <color id="fillcolorhover" needAlpha="true" conditionalParam="alwayshoverstate" customize="false" allowDynamicSource="false" name="Fill color on hover" conditionalValues="true" default="#ffffff" source="customColor" uiPreview="false" defaultAlpha="0.6"/>
+     </group>
+    </display>
+    <display type="common">
+     <bool id="pauserotationonhover" customize="false" name="Pause autorotation on hover" default="false" uiPreview="false"/>
+     <string id="tooltipTemplate" customize="false" name="Tooltip text or placeholder" description="Enter a tooltip text which will be assigned to all spots with that style.&#xa;And/or use a placeholder&#xa;- %p for the target panorama or group name&#xa;- %d for the target panorama or group description" needTranslation="true" default="" uiPreview="false"/>
+    </display>
+    <action id="object" locked="False" sourceId="-1" startYaw="0" depends="" callTemplate="loadpanoramaactioncall.tmpl" customTargetView="False" name="Go to a panorama or a group" description="Load a specific panorama or the first panorama of a specific group." contentTemplate="" type="Object" category="basic" startPitch="0" targetId="-1" internal="0" startFov="0">
+     <select id="sourcetransition" customize="true" name="Source transition" default="none" uiPreview="false">
+      <item name="None" value="none"/>
+      <item name="Look to the spot" value="looktospot"/>
+      <item name="Zoom in on the spot" value="zoominonspot"/>
+      <item name="Zoom out" value="zoomoutonpanorama"/>
+     </select>
+     <select id="targettransition" customize="true" name="Target transition" default="loadspotview" uiPreview="false">
+      <item name="None" value="none"/>
+      <item name="Custom view to panorama view" value="spotviewtopanoview"/>
+      <item name="Load custom view" value="loadspotview"/>
+      <item name="Load panorama view" value="loadpanoview"/>
+      <item name="Panorama view to custom view" value="panoviewtospotview"/>
+     </select>
+    </action>
+   </presetAction>
+   <presetAction id="user_defaultsound0" locked="False" timestamp="0" isDefault="True" objectId="0" type="actionsound" spotType="sound">
+    <description previewFile=":/UI/spotsoundpreview.png" name="Default Sound Spot Style" description="tr:This is the default preset for sound hotspots"/>
+    <display type="sound">
+     <bool id="endless" customize="false" name="Endless sound" default="true" uiPreview="false"/>
+     <number id="loops" minimum="1" conditionalParam="endless" customize="false" maximum="9999" name="Number of loops" conditionalValues="false" default="1" uiPreview="false" suffix=""/>
+     <number id="range" minimum="0" customize="false" maximum="360" name="Sound Range" default="90" uiPreview="false" suffix=" °"/>
+     <label id="rangewarning" customize="false" name="The directional sound can only be applied into the Flash player. On HTML5 player the directional sound will be played as a standard sound." uiPreview="false"/>
+    </display>
+   </presetAction>
+   <presetAction id="user_defaultvideo0" locked="False" timestamp="0" isDefault="True" objectId="0" type="actionrectvideo" spotType="rectvideo,livepano">
+    <description previewFile=":/UI/spotvideopreview.png" name="Default Video Spot Style" description="tr:This is the default preset for video hotspots"/>
+    <display type="rectvideo">
+     <bool id="loop" customize="false" name="Loop when reaching end" default="true" uiPreview="false"/>
+     <bool id="pausedonstart" customize="false" name="Paused on start" default="false" uiPreview="false"/>
+     <bool id="controlsplaypause" customize="false" name="Display Play and Pause buttons over the video" default="false" uiPreview="false"/>
+     <bool id="directionalsound" customize="false" name="Directional sound" default="true" uiPreview="false"/>
+     <number id="range" minimum="0" conditionalParam="directionalsound" customize="false" maximum="360" name="Sound Range" conditionalValues="true" default="90" uiPreview="false" suffix=" °"/>
+     <label id="rangewarning" conditionalParam="directionalsound" customize="false" name="The directional sound can only be applied into the Flash player. On HTML5 player the directional sound will be played as a standard sound." conditionalValues="true" uiPreview="false"/>
+     <advanced id="advancedGrp" customize="false" uiPreview="false">
+      <bool id="useloaderanimation" customize="false" name="Display a loading animation before the video is displayed" default="true" uiPreview="false"/>
+      <bool id="pausebackgroundsound" customize="false" name="Pause other sounds when video is playing" default="true" uiPreview="false"/>
+      <bool id="parallax" customize="false" name="Parallax effect" default="false" uiPreview="false"/>
+      <select id="parallaxstrength" conditionalParam="parallax" customize="false" name="Parallax strength" conditionalValues="true" default="0.5" uiPreview="false">
+       <item name="Small" value="0.25"/>
+       <item name="Medium" value="0.5"/>
+       <item name="Large" value="0.75"/>
+       <item name="Maximum" value="1.00"/>
+      </select>
+      <select id="parallaxmode" conditionalParam="parallax" customize="false" name="Parallax mode" conditionalValues="true" default="rotation" uiPreview="false">
+       <item name="Move in same direction as the sphere" value="rotation"/>
+       <item name="Move in opposite direction of the sphere" value="displacement"/>
+      </select>
+     </advanced>
+    </display>
+    <display type="common">
+     <bool id="pauserotationonhover" customize="false" name="Pause autorotation on hover" default="false" uiPreview="false"/>
+     <string id="tooltipTemplate" customize="false" name="Tooltip text or placeholder" description="Enter a tooltip text which will be assigned to all spots with that style.&#xa;And/or use a placeholder&#xa;- %p for the target panorama or group name&#xa;- %d for the target panorama or group description" needTranslation="true" default="" uiPreview="false"/>
+    </display>
+    <action id="none" locked="False" depends="" callTemplate="" name="" description="" contentTemplate="" type="" category="" internal="0"/>
+   </presetAction>
+   <presetAction id="user_defaultwebcontent0" locked="False" timestamp="0" isDefault="True" objectId="0" type="actionrectwebcontent" spotType="rectwebcontent">
+    <description previewFile=":/UI/spotwebcontentpreview.png" name="Default Web Content Spot Style" description="tr:This is the default preset for web content hotspots"/>
+   </presetAction>
+  </presetActions>
+ </project>
+ <filesCache/>
+</panotour>
